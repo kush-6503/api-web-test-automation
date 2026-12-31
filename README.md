@@ -1,5 +1,7 @@
 # API and Web Test Automation (Pytest, Playwright, FastAPI)
 
+**Stack:** Python · Pytest · Playwright · FastAPI · SQLite
+
 A small vendor-registration app and the automated suite that tests it at two layers: HTTP API and real browser.
 
 ```mermaid
